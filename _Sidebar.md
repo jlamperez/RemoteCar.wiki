@@ -1,4 +1,4 @@
-[Remote Car](https://github.com/jlamperez/RemoteCar/wiki/RemoteCar-home#remotecar)
+[Remote Car](https://github.com/jlamperez/RemoteCar/wiki/RemoteCar-home)
 
 [Embedded Code](https://github.com/jlamperez/RemoteCar/wiki#embedded-code)
 
