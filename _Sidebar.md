@@ -1,2 +1,2 @@
-Embedded Code
-Android Code
+ 1. Embedded Code
+ 2. Android Code
