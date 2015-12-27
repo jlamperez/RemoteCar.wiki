@@ -1,5 +1,5 @@
 [Remote Car](https://github.com/jlamperez/RemoteCar/wiki#remotecar)
 
-[Embedded Code](https://github.com/jlamperez/RemoteCar/wiki#embedded-code)
+[Embedded Code](https://github.com/jlamperez/RemoteCar/wiki/Embedded-Code)
 
 [Android Code](https://github.com/jlamperez/RemoteCar/wiki#android-code)
