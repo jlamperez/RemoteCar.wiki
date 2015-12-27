@@ -1,7 +1,5 @@
-# Welcome to the RemoteCar wiki!
+# RemoteCar 
 
 ## Embedded Code
-### Car controller
-### Remote controller
-### State Machine
+
 ## Android Code
