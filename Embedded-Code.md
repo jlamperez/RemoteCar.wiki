@@ -12,4 +12,6 @@ The code will be divided in three different layers:
 ### hal_core
 ## libs
 ### state machine
+
 ### circular buffer
+![](D:\Mondragon\Asignaturas\1-Semestre\6.-MÉTODOS Y ESTÁNDARES DE PROGRAMACIÓN\remotCar.png)
