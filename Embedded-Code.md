@@ -36,15 +36,18 @@ Como usamos el automata y la condición de Stop es E_nulo.
 FIN_AUTOMATA(car_logic,1,E_nulo)
 ```
 
+Libreria
 
 ```c
 void EjecutaAutomata(TS_AUTOMATA *elAutomata)
 {
 	TS_ESTADO **Indx;    /* Valor indice rastreador */
 ```
+Se ejecuta la condición de Stop del automata que es E_nulo. Este retorna false.
 ```c
 	if (elAutomata->StopCond())  return;
 ```
+
 ```c
 	for (Indx = elAutomata->estado; *Indx != NULL; ++Indx)
 	{
